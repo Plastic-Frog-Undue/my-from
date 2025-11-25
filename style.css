@@ -10,26 +10,26 @@ input {
     box-sizing: border-box;
   }
   
-input:invalid {
+  input:invalid {
     border-color: red;
   }
   
-input:valid {
+  input:valid {
     border-color: green;
   }
   
-.error {
+  .error {
     color: red;
     font-size: 0.9em;
-}
+  }
   
-#formMessage {
+  #formMessage {
     font-weight: bold;
     margin-top: 10px;
     color: green;
-}
+  }
   
-button {
+  button {
     border: none;
     background: #ff4d4d;
     color: white;
@@ -41,7 +41,7 @@ button {
     transition: background 0.2s ease;
   }
   
-button:hover {
+  button:hover {
     background: #c42424;
   }
   
@@ -53,11 +53,11 @@ button:hover {
       padding: 8px;
 }
   
-button {
+ button {
       width: 100%;
       padding: 10px;
       font-size: 1rem;
       border-radius: 25px;
     }
- }
+}
   
